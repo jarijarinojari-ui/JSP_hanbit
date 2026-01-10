@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="04.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="05.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="06.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="07.BookMarket/BookMarket 정정리소스관리/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="07.BookMarket/BookMarket 파일업로드/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="08.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="09.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="10.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="11.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="12.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="13.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="14.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="15.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="16.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="17.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="src" path="18.BookMarket/BookMarket/src/main/java"/>
+	<classpathentry kind="lib" path="07.BookMarket/BookMarket 파일업로드/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="08.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="09.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="09.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="10.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="10.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="11.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="11.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="12.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="12.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="13.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="13.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="14.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="14.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="15.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="15.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="15.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/mysql-connector-j-8.0.33.jar"/>
+	<classpathentry kind="lib" path="16.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="16.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="16.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/mysql-connector-j-8.0.33.jar"/>
+	<classpathentry kind="lib" path="17.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="17.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="17.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/mysql-connector-j-8.0.33.jar"/>
+	<classpathentry kind="lib" path="18.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos_2.jar"/>
+	<classpathentry kind="lib" path="18.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/cos2.jar"/>
+	<classpathentry kind="lib" path="18.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2_v10.jar"/>
+	<classpathentry kind="lib" path="18.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/jstl-1.2.jar"/>
+	<classpathentry kind="lib" path="18.BookMarket/BookMarket/src/main/webapp/WEB-INF/lib/mysql-connector-j-8.0.33.jar"/>
+	<classpathentry kind="con" path="org.eclipse.jst.j2ee.internal.web.container"/>
+	<classpathentry kind="con" path="org.eclipse.jst.j2ee.internal.module.container"/>
+	<classpathentry kind="output" path="04.BookMarket/BookMarket/build/classes"/>
+</classpath>

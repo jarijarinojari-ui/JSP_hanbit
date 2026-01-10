@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+    <wb-module deploy-name="BookMarket">
+        <wb-resource deploy-path="/" source-path="/src/main/webapp" tag="defaultRootSource"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/04.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/05.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/06.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/07.BookMarket/BookMarket 정정리소스관리/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/07.BookMarket/BookMarket 파일업로드/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/08.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/09.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/10.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/11.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/12.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/13.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/14.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/15.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/16.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/17.BookMarket/BookMarket/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/18.BookMarket/BookMarket/src/main/java"/>
+        <property name="context-root" value="BookMarket"/>
+        <property name="java-output-path" value="/BookMarket/04.BookMarket/BookMarket/build/classes"/>
+    </wb-module>
+</project-modules>
